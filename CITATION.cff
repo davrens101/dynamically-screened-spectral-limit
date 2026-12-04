@@ -7,12 +7,12 @@ license: Apache-2.0
 authors:
   - family-names: Rens
     given-names: Davis
-    affiliation: SuperMatics Inc.
+    affiliation: SuperMatics (acquired 2026)
     orcid: 'https://orcid.org/0000-0001-5839-5197'
     website: 'https://github.com/davrens101'
 doi: 10.5281/zenodo.24694267
-url: 'https://supermatics.io/research/dynamically-screened-spectral-limit'
-repository-code: 'https://github.com/SuperMatics-Inc/dynamically-screened-spectral-limit'
+url: 'https://doi.org/10.5281/zenodo.24694259'
+repository-code: 'https://github.com/davrens101/dynamically-screened-spectral-limit'
 identifiers:
   - type: doi
     value: 10.5281/zenodo.24694259
@@ -23,7 +23,7 @@ preferred-citation:
   authors:
     - family-names: Rens
       given-names: Davis
-      affiliation: SuperMatics Inc.
+      affiliation: SuperMatics (acquired 2026)
       orcid: 'https://orcid.org/0000-0001-5839-5197'
       website: 'https://github.com/davrens101'
   doi: 10.5281/zenodo.24694259
