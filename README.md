@@ -1,14 +1,14 @@
-Maintained by Davis Rens (author). Originally published as SuperMatics-Inc/dynamically-screened-spectral-limit; archived copy with full history. Licence unchanged.
+Maintained by Davis Rens (author). Archived copy with full history. Licence unchanged.
 
 Zenodo: <https://doi.org/10.5281/zenodo.24694259>
 
 # A spectral limit for a dynamically screened pairing onset
 
-[Davis Rens](https://github.com/davrens101) · SuperMatics Inc. · [ORCID 0000-0001-5839-5197](https://orcid.org/0000-0001-5839-5197) · Version 1.0.0
+[Davis Rens](https://github.com/davrens101) · SuperMatics (acquired 2026) · [ORCID 0000-0001-5839-5197](https://orcid.org/0000-0001-5839-5197) · Version 1.0.0
 
 - Preprint: [PDF](paper/dynamically-screened-spectral-limit.pdf) · [DOI 10.5281/zenodo.24694259](https://doi.org/10.5281/zenodo.24694259)
 - Replay supplement: [DOI 10.5281/zenodo.24694267](https://doi.org/10.5281/zenodo.24694267)
-- Research record: <https://supermatics.io/research/dynamically-screened-spectral-limit>
+- Research record: <https://doi.org/10.5281/zenodo.24694259>
 
 ## What the paper proves
 
