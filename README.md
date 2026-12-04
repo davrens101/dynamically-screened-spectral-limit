@@ -1,8 +1,11 @@
-Maintained by Davis Rens (author). Archived copy with full history. Licence unchanged.
-
-Zenodo: <https://doi.org/10.5281/zenodo.24694259>
-
 # A spectral limit for a dynamically screened pairing onset
+
+Replay the finite checks for the spectral limit of a dynamically screened pairing onset.
+
+**Preprint, sole author: Davis Rens.**
+
+Quick check (see dependencies below): `python -I -B replay/replay.py`.
+
 
 [Davis Rens](https://github.com/davrens101) · SuperMatics (acquired 2026) · [ORCID 0000-0001-5839-5197](https://orcid.org/0000-0001-5839-5197) · Version 1.0.0
 
@@ -27,3 +30,5 @@ The script uses only the Python 3 standard library. Do not use `-O` or `-OO`. Ex
 AI agents generated the proofs, code and drafts under D. Rens' direction, and separate AI agents carried out the independent reviews. This preprint has not been peer reviewed.
 
 The replay code and its embedded witness vectors are released under Apache-2.0 (`LICENSE`). The manuscript under `paper/`, including the PDF, is released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+AI agents drafted code, proofs and manuscripts under my review; disclosed in each paper.
